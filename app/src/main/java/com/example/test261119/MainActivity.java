@@ -26,7 +26,6 @@ public class MainActivity extends AppCompatActivity {
         binding.btnDepAll.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                CounterListener.count -= 10;
                 CounterListener.deposit(CounterListener.count, binding.getRoot(), binding.tvCounter);
             }
         });
